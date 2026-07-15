@@ -1,0 +1,70 @@
+/* main.css */
+@layer utilities {
+    .text-outline {
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+    }
+    .text-outline:hover {
+        color: white;
+        -webkit-text-stroke: 1px transparent;
+    }
+    
+    .text-flame-outline {
+        color: transparent;
+        -webkit-text-stroke: 1px #FF4500;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .clip-text-flame {
+        background: linear-gradient(135deg, #FF4500 0%, #FF0000 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+    }
+}
+
+/* Custom Cursor adjustments */
+body {
+    cursor: none;
+}
+a, button, input, textarea {
+    cursor: none;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+    display: flex;
+    animation: marquee 20s linear infinite;
+}
+
+/* Glassmorphism panel */
+.glass-panel {
+    background: rgba(25, 25, 25, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-hover:hover {
+    background: rgba(35, 35, 35, 0.6);
+    border: 1px solid rgba(255, 69, 0, 0.3);
+}
+
+/* Horizontal Scroll Container */
+.horizontal-scroll-wrapper {
+    display: flex;
+    flex-wrap: nowrap;
+}

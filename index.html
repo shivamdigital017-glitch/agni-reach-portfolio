@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agni Reach | Ignite. Connect. Grow.</title>
+    <meta name="description" content="We don't just market brands — we make them unforgettable. Agni Reach is a performance-obsessed digital media marketing agency.">
+    <meta property="og:title" content="Agni Reach | Digital Marketing Agency">
+    <meta property="og:description" content="Ignite. Connect. Grow. We make brands unforgettable.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#050505',
+                        brand: {
+                            orange: '#FF4500',
+                            red: '#FF0000',
+                            teal: '#00F0FF',
+                            purple: '#8A2BE2',
+                        }
+                    },
+                    backgroundImage: {
+                        'flame-gradient': 'linear-gradient(135deg, #FF4500 0%, #FF0000 100%)',
+                        'subtle-ember': 'radial-gradient(circle at center, rgba(255, 69, 0, 0.15) 0%, rgba(5, 5, 5, 0) 70%)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="bg-dark text-gray-200 font-sans antialiased overflow-x-hidden selection:bg-brand-orange selection:text-white cursor-none">
+    
+    <!-- Custom Cursor -->
+    <div id="custom-cursor" class="fixed top-0 left-0 w-6 h-6 bg-brand-orange rounded-full pointer-events-none z-50 mix-blend-screen opacity-70 blur-[2px] transition-transform duration-100 ease-out transform -translate-x-1/2 -translate-y-1/2"></div>
+    <div id="custom-cursor-glow" class="fixed top-0 left-0 w-32 h-32 bg-brand-orange rounded-full pointer-events-none z-40 opacity-20 blur-3xl transition-transform duration-300 ease-out transform -translate-x-1/2 -translate-y-1/2"></div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Navbar -->
+            <nav class="fixed w-full z-40 top-0 px-6 py-4 md:px-12 md:py-6 flex justify-between items-center mix-blend-difference">
+                <a href="#" class="font-display font-bold text-xl md:text-2xl tracking-tighter text-white group flex items-center cursor-hover">
+                    <img src="logo.png" alt="Agni Reach Logo" class="h-10 md:h-12 object-contain filter drop-shadow-md">
+                </a>
+                <div class="hidden md:flex gap-8 text-sm font-medium">
+                    <a href="#about" class="hover:text-brand-orange transition-colors">About</a>
+                    <a href="#services" class="hover:text-brand-orange transition-colors">Expertise</a>
+                    <a href="#work" class="hover:text-brand-orange transition-colors">Work</a>
+                    <a href="#contact" class="hover:text-brand-orange transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <i data-lucide="menu"></i>
+                </button>
+            </nav>
+
+            <!-- Hero Section -->
+            <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+                <!-- Background Marquee -->
+                <div class="absolute inset-0 flex flex-col justify-center gap-4 opacity-10 -z-10 select-none pointer-events-none transform -skew-y-6 scale-110">
+                    <div class="whitespace-nowrap flex font-display text-[8vw] font-bold text-outline animate-marquee" style="animation-direction: normal; animation-duration: 30s;">
+                        <span>SEO • PPC • BRANDING • CONTENT • META ADS • SEO • PPC • BRANDING • CONTENT • META ADS • </span>
+                        <span>SEO • PPC • BRANDING • CONTENT • META ADS • SEO • PPC • BRANDING • CONTENT • META ADS • </span>
+                    </div>
+                    <div class="whitespace-nowrap flex font-display text-[8vw] font-bold text-outline animate-marquee" style="animation-direction: reverse; animation-duration: 35s;">
+                        <span>STRATEGY • GROWTH • DATA • PERFORMANCE • STRATEGY • GROWTH • DATA • PERFORMANCE • </span>
+                        <span>STRATEGY • GROWTH • DATA • PERFORMANCE • STRATEGY • GROWTH • DATA • PERFORMANCE • </span>
+                    </div>
+                </div>
+
+                <div class="container mx-auto px-6 relative z-10">
+                    <div class="flex flex-col md:flex-row items-center md:items-end justify-between gap-12">
+                        <div class="max-w-4xl">
+                            <h1 class="font-display font-bold text-[15vw] md:text-[9vw] leading-[0.8] tracking-tighter mix-blend-difference" id="hero-title">
+                                <span class="block hover:clip-text-flame transition-all duration-500 cursor-hover">AGNI</span>
+                                <span class="block pl-0 md:pl-24 text-outline hover:text-white transition-all duration-500 cursor-hover">REACH</span>
+                            </h1>
+                        </div>
+                        <div class="max-w-xs md:max-w-sm pb-4 md:pb-8">
+                            <p class="font-sans text-lg md:text-xl text-gray-300 font-medium mb-6">
+                                We don't just market brands — we make them unforgettable.
+                            </p>
+                            <div class="flex flex-wrap gap-4">
+                                <a href="#contact" class="px-8 py-4 bg-brand-orange text-white font-bold rounded-full hover:bg-white hover:text-dark transition-colors duration-300 cursor-hover flex items-center gap-2 group">
+                                    Start a Project 
+                                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                                </a>
+                                <a href="#work" class="px-8 py-4 border border-gray-600 text-white font-bold rounded-full hover:border-brand-orange hover:text-brand-orange transition-colors duration-300 cursor-hover">
+                                    See the Work
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="py-24 md:py-32 relative border-t border-gray-800">
+                <div class="container mx-auto px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                        <div class="md:col-span-5 relative">
+                            <div class="aspect-square w-64 h-64 md:w-80 md:h-80 mx-auto bg-gray-900 rounded-full overflow-hidden relative glass-panel border-4 border-brand-orange/20 shadow-[0_0_50px_rgba(255,69,0,0.1)]">
+                                <img src="owner.jpg" alt="Shivam Yadav" class="w-full h-full object-cover">
+                            </div>
+                            <div class="absolute -bottom-6 -right-6 md:-right-12 bg-dark border border-brand-orange/30 p-6 rounded-full w-32 h-32 flex items-center justify-center rotate-12 hover:rotate-0 transition-transform duration-500 glass-panel">
+                                <span class="font-display font-bold text-center text-sm tracking-widest text-brand-orange uppercase">Digital<br>Marketer</span>
+                            </div>
+                        </div>
+                        <div class="md:col-span-7 md:pl-12">
+                            <h2 class="font-display text-4xl md:text-6xl font-bold mb-8 tracking-tight">The Fire Behind<br><span class="clip-text-flame">The Brand.</span></h2>
+                            <p class="text-xl md:text-2xl text-gray-400 font-sans leading-relaxed mb-8">
+                                "I'm Shivam Yadav, Founder of Agni Reach, a digital media marketing agency dedicated to helping businesses build impactful brands and achieve measurable growth. I believe successful marketing is a blend of creativity, strategy, and data-driven execution."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bento Services -->
+            <section id="services" class="py-24 md:py-32 bg-zinc-950">
+                <div class="container mx-auto px-6">
+                    <h2 class="font-display text-5xl md:text-7xl font-bold mb-16 tracking-tighter text-center md:text-left">Agency <span class="text-outline">Expertise</span></h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 auto-rows-[250px] md:auto-rows-[300px]">
+                        <!-- Large Box 1 -->
+                        <div class="md:col-span-2 md:row-span-2 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('Content Strategy & Branding', 'A strong brand narrative isn\'t just what you say, it\'s what they feel. In a crowded feed, consistency and a distinct voice build trust faster than ad spend alone.')">
+                            <img src="expertise_ai.png" alt="Expertise AI" class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-orange/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-brand-orange/20 transition-colors duration-500"></div>
+                            <div class="z-10 relative">
+                                <h3 class="font-display text-3xl font-bold mb-2">Content Strategy & Branding</h3>
+                                <p class="text-gray-300 font-medium drop-shadow-md">Crafting narratives that stick.</p>
+                            </div>
+                            <div class="translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 z-10 relative">
+                                <p class="text-sm font-bold text-brand-orange mb-1">Click to reveal insight <i data-lucide="arrow-right" class="w-4 h-4 inline"></i></p>
+                            </div>
+                            <i data-lucide="feather" class="absolute bottom-8 right-8 w-12 h-12 text-gray-400 group-hover:text-brand-orange transition-colors duration-500 z-10"></i>
+                        </div>
+                        
+                        <!-- Box 2 -->
+                        <div class="md:col-span-1 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('SEO (Search Engine Optimization)', 'Over 68% of online experiences begin with a search engine. Proper technical SEO and keyword strategy ensure you are capturing high-intent traffic for free.')">
+                            <img src="service_seo.png" alt="SEO AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <h3 class="font-display text-xl font-bold z-10 relative">SEO</h3>
+                            <div class="flex items-end justify-between z-10 relative">
+                                <span class="text-4xl font-bold text-gray-500 group-hover:text-brand-orange transition-colors">#1</span>
+                                <i data-lucide="search" class="text-gray-600 group-hover:text-brand-teal transition-colors"></i>
+                            </div>
+                        </div>
+
+                        <!-- Box 3 -->
+                        <div class="md:col-span-1 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group bg-gradient-to-br hover:from-dark hover:to-zinc-900 transition-colors relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('Social Media Marketing', 'Social media is a two-way street. It\'s not just about broadcasting; it\'s about active community management, trend-jacking, and staying top-of-mind.')">
+                            <img src="service_social.png" alt="Social Media AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <h3 class="font-display text-xl font-bold z-10 relative">Social Media Marketing</h3>
+                            <i data-lucide="smartphone" class="w-8 h-8 text-gray-600 group-hover:text-brand-orange transition-colors self-end z-10 relative"></i>
+                        </div>
+
+                        <!-- Box 4 -->
+                        <div class="md:col-span-2 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex items-center justify-between group overflow-hidden relative cursor-hover cursor-pointer" onclick="openExpertiseModal('PPC Advertising', 'Paid ads allow precise targeting. By A/B testing ad creatives and optimizing landing pages, you can predictable turn $1 into $3 or $5.')">
+                            <img src="service_ppc.png" alt="PPC AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-orange/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                            <h3 class="font-display text-2xl font-bold z-10 relative">PPC Advertising</h3>
+                            <div class="text-right z-10 relative">
+                                <p class="text-brand-orange font-bold group-hover:scale-105 transition-transform">ROI Focused</p>
+                                <p class="text-3xl font-display font-bold">3x-5x</p>
+                            </div>
+                        </div>
+
+                        <!-- Box 5 -->
+                        <div class="md:col-span-1 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-6 flex flex-col justify-center items-center text-center group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('WhatsApp Lead Gen', 'WhatsApp has a 98% open rate compared to 20% for email. Conversational marketing right in the user\'s pocket drastically shortens the sales cycle.')">
+                            <img src="service_whatsapp.png" alt="WhatsApp AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <i data-lucide="message-circle" class="w-10 h-10 mb-4 text-gray-500 group-hover:text-green-500 transition-colors z-10 relative"></i>
+                            <h3 class="font-display text-lg font-bold leading-tight z-10 relative">WhatsApp Lead Gen</h3>
+                        </div>
+
+                        <!-- Box 6 -->
+                        <div class="md:col-span-1 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-6 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('Data Analytics & Reporting', 'What gets measured gets managed. Setting up proper GA4 and Meta Pixel tracking ensures every campaign decision is backed by hard math, not guesses.')">
+                            <img src="service_data.png" alt="Data Analytics AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
+                            <h3 class="font-display text-lg font-bold z-10 relative">Data Analytics & Reporting</h3>
+                            <i data-lucide="bar-chart-2" class="w-8 h-8 text-gray-600 group-hover:text-brand-orange transition-colors self-end z-10 relative"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills & Tools Marquee -->
+            <section class="py-12 border-y border-gray-800 bg-dark overflow-hidden flex whitespace-nowrap">
+                <div class="animate-marquee flex gap-12 items-center text-gray-500 font-display font-bold text-2xl">
+                    <span>Meta Ads Manager</span><span class="text-brand-orange">•</span>
+                    <span>Google Ads</span><span class="text-brand-orange">•</span>
+                    <span>Canva Pro</span><span class="text-brand-orange">•</span>
+                    <span>Figma</span><span class="text-brand-orange">•</span>
+                    <span>WordPress</span><span class="text-brand-orange">•</span>
+                    <span>Shopify</span><span class="text-brand-orange">•</span>
+                    <span>Google Analytics</span><span class="text-brand-orange">•</span>
+                    <span>Search Console</span><span class="text-brand-orange">•</span>
+                    <span>SEMrush</span><span class="text-brand-orange">•</span>
+                    <span>CapCut</span><span class="text-brand-orange">•</span>
+                    <span>ChatGPT</span><span class="text-brand-orange">•</span>
+                    <span>Adobe CC</span><span class="text-brand-orange">•</span>
+                    <span>Notion</span><span class="text-brand-orange">•</span>
+                </div>
+                <!-- Duplicate for seamless scroll -->
+                <div class="animate-marquee flex gap-12 items-center text-gray-500 font-display font-bold text-2xl" aria-hidden="true">
+                    <span>Meta Ads Manager</span><span class="text-brand-orange">•</span>
+                    <span>Google Ads</span><span class="text-brand-orange">•</span>
+                    <span>Canva Pro</span><span class="text-brand-orange">•</span>
+                    <span>Figma</span><span class="text-brand-orange">•</span>
+                    <span>WordPress</span><span class="text-brand-orange">•</span>
+                    <span>Shopify</span><span class="text-brand-orange">•</span>
+                    <span>Google Analytics</span><span class="text-brand-orange">•</span>
+                    <span>Search Console</span><span class="text-brand-orange">•</span>
+                    <span>SEMrush</span><span class="text-brand-orange">•</span>
+                    <span>CapCut</span><span class="text-brand-orange">•</span>
+                    <span>ChatGPT</span><span class="text-brand-orange">•</span>
+                    <span>Adobe CC</span><span class="text-brand-orange">•</span>
+                    <span>Notion</span><span class="text-brand-orange">•</span>
+                </div>
+            </section>
+
+            <!-- Case Studies (Slider) -->
+            <section id="work" class="bg-dark relative">
+                <div class="container mx-auto px-6 pt-24 pb-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                        <div>
+                            <h2 class="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-4">Proof of <span class="clip-text-flame">Ignition.</span></h2>
+                            <p class="text-xl text-gray-400">The numbers that matter.</p>
+                        </div>
+                        <div class="flex gap-4 pb-4">
+                            <button id="prev-case" class="w-14 h-14 bg-gray-900 border border-gray-700 rounded-full flex items-center justify-center text-white hover:bg-brand-orange transition-colors cursor-hover hover:border-brand-orange z-20">
+                                <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                            </button>
+                            <button id="next-case" class="w-14 h-14 bg-gray-900 border border-gray-700 rounded-full flex items-center justify-center text-white hover:bg-brand-orange transition-colors cursor-hover hover:border-brand-orange z-20">
+                                <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="cases-container" class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar w-full min-h-[70vh] scroll-smooth pb-12">
+                    
+                    <!-- Case 1 -->
+                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                        <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                            <div class="order-2 md:order-1">
+                                <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">SK Photography India</h3>
+                                <p class="text-gray-400 text-lg mb-8">Challenge: Build massive local presence and drive engagement for a premium photography brand.</p>
+                                <div class="grid grid-cols-2 gap-8 mb-8">
+                                    <div>
+                                        <p class="text-brand-orange font-bold text-sm mb-1 uppercase tracking-wider">Followers</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold stat-counter" data-target="11000">+0</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-brand-orange font-bold text-sm mb-1 uppercase tracking-wider">Views</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold">2.5M</p>
+                                    </div>
+                                </div>
+                                <p class="text-xl border-l-2 border-brand-orange pl-4">Achieved 300%+ engagement growth in 6 months.</p>
+                            </div>
+                            <div class="order-1 md:order-2 aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden glass-panel relative group">
+                                <!-- Background Image (using provided asset if applicable, or placeholder) -->
+                                <img src="portfolio_sk_photography_1778393618393.png" alt="SK Photography" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105 transform">
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 2 -->
+                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                        <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                            <div class="order-2 md:order-1">
+                                <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Magnet Memories 4U</h3>
+                                <p class="text-gray-400 text-lg mb-8">Challenge: Generate high-intent leads and drive direct messaging conversions.</p>
+                                <div class="grid grid-cols-2 gap-8 mb-8">
+                                    <div>
+                                        <p class="text-brand-teal font-bold text-sm mb-1 uppercase tracking-wider">Reach</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold stat-counter" data-target="48672">0</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-brand-teal font-bold text-sm mb-1 uppercase tracking-wider">Impressions</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold stat-counter" data-target="350000">0</p>
+                                    </div>
+                                </div>
+                                <p class="text-xl border-l-2 border-brand-teal pl-4">200%+ growth in enquiries, 1,198 link clicks, 641 messaging conversations.</p>
+                            </div>
+                            <div class="order-1 md:order-2 aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden glass-panel relative group">
+                                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1000&auto=format&fit=crop" alt="Event Services" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105 transform">
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark/90 to-transparent pointer-events-none"></div>
+                                <div class="absolute bottom-6 left-6 font-display text-3xl font-bold tracking-widest text-white pointer-events-none">HYDERABAD</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 3 -->
+                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                        <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                            <div class="order-2 md:order-1">
+                                <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Indiana Minerals</h3>
+                                <p class="text-gray-400 text-lg mb-8">Challenge: Establish B2B dominance and generate highly qualified corporate leads.</p>
+                                <div class="mb-8">
+                                    <p class="text-white font-bold text-sm mb-2 uppercase tracking-wider">Result</p>
+                                    <p class="font-display text-4xl md:text-5xl font-bold text-outline hover:text-white transition-colors duration-500">Qualified B2B Lead Gen Pipeline established with steady MoM growth.</p>
+                                </div>
+                            </div>
+                            <div class="order-1 md:order-2 aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden glass-panel relative group">
+                                <img src="portfolio_indiana_minerals_1778393574497.png" alt="Indiana Minerals" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105 transform grayscale group-hover:grayscale-0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 4 -->
+                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                        <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                            <div class="order-2 md:order-1">
+                                <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Dev Ashok Enclave Builders</h3>
+                                <p class="text-gray-400 text-lg mb-8">Challenge: Drive high-value real estate leads and establish premium brand positioning.</p>
+                                <div class="grid grid-cols-2 gap-8 mb-8">
+                                    <div>
+                                        <p class="text-brand-orange font-bold text-sm mb-1 uppercase tracking-wider">Leads</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold stat-counter" data-target="850">+0</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-brand-orange font-bold text-sm mb-1 uppercase tracking-wider">Conversion</p>
+                                        <p class="font-display text-5xl md:text-7xl font-bold">12%</p>
+                                    </div>
+                                </div>
+                                <p class="text-xl border-l-2 border-brand-orange pl-4">Consistent flow of qualified property buyers and site visits.</p>
+                            </div>
+                            <div class="order-1 md:order-2 aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden glass-panel relative group">
+                                <img src="portfolio_sanfran_group_1778393658507.png" alt="Dev Ashok Enclave Builders" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105 transform">
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 5 -->
+                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                        <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                            <div class="order-2 md:order-1">
+                                <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Anvi Homeopathic Clinic</h3>
+                                <p class="text-gray-400 text-lg mb-8">Challenge: Increase patient acquisition and local footfall for a specialized healthcare clinic.</p>
+                                <div class="mb-8">
+                                    <p class="text-brand-teal font-bold text-sm mb-2 uppercase tracking-wider">Result</p>
+                                    <p class="font-display text-4xl md:text-5xl font-bold text-outline hover:text-white transition-colors duration-500">Steady surge in local patient bookings via targeted Meta Ads.</p>
+                                </div>
+                            </div>
+                            <div class="order-1 md:order-2 aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden glass-panel relative group">
+                                <img src="portfolio_anvi_homeopathy_1778393631948.png" alt="Anvi Homeopathic Clinic" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700 group-hover:scale-105 transform grayscale group-hover:grayscale-0">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- More Work Strip -->
+            <section class="py-8 bg-brand-orange text-dark font-display font-bold text-xl md:text-3xl overflow-hidden relative">
+                <div class="animate-marquee flex gap-12 whitespace-nowrap items-center" style="animation-duration: 25s;">
+                    <span>Ibiza The Luxurious Club <span class="font-sans font-normal text-lg ml-2 opacity-80">(Sold out events)</span></span> •
+                    <span>Burger Budds Cafe <span class="font-sans font-normal text-lg ml-2 opacity-80">(40% Footfall increase)</span></span> •
+                    <span>Anvi Homeopathic <span class="font-sans font-normal text-lg ml-2 opacity-80">(Patient acquisition)</span></span> •
+                    <span>Ibiza The Luxurious Club <span class="font-sans font-normal text-lg ml-2 opacity-80">(Sold out events)</span></span> •
+                    <span>Burger Budds Cafe <span class="font-sans font-normal text-lg ml-2 opacity-80">(40% Footfall increase)</span></span> •
+                    <span>Anvi Homeopathic <span class="font-sans font-normal text-lg ml-2 opacity-80">(Patient acquisition)</span></span> •
+                </div>
+            </section>
+
+            <!-- Testimonials Marquee -->
+            <section class="py-24 md:py-32 bg-dark overflow-hidden">
+                <div class="container mx-auto px-6 mb-16">
+                    <h2 class="font-display text-4xl md:text-5xl font-bold text-center">Words from the <span class="text-brand-orange">Frontlines.</span></h2>
+                </div>
+                
+                <div class="flex gap-6 overflow-x-hidden relative w-[200vw] md:w-[150vw] left-0 group">
+                    <div class="animate-marquee flex gap-6 group-hover:[animation-play-state:paused]" style="animation-duration: 40s;">
+                        <!-- T1 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Agni Reach transformed our digital presence. The leads generated were exactly what we needed."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-orange/20 rounded-full flex items-center justify-center font-display font-bold text-brand-orange text-lg">RB</div>
+                                <div>
+                                    <p class="font-bold font-display">Rajesh Babai</p>
+                                    <p class="text-sm text-gray-500">Magnet Memories 4U</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- T2 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"11K followers in 6 months is no joke. The engagement is through the roof."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-teal/20 rounded-full flex items-center justify-center font-display font-bold text-brand-teal text-lg">SK</div>
+                                <div>
+                                    <p class="font-bold font-display">Sunny Kushwaha</p>
+                                    <p class="text-sm text-gray-500">SK Photography India</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- T3 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Solid B2B lead generation. Highly recommend Shivam and his team for strategic growth."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center font-display font-bold text-purple-500 text-lg">AN</div>
+                                <div>
+                                    <p class="font-bold font-display">Abraham Naushad</p>
+                                    <p class="text-sm text-gray-500">Indiana Minerals</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- T4 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Our patient acquisition grew steadily thanks to their targeted local campaigns."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-blue-500/20 rounded-full flex items-center justify-center font-display font-bold text-blue-500 text-lg">SV</div>
+                                <div>
+                                    <p class="font-bold font-display">Dr. Shikha Verma</p>
+                                    <p class="text-sm text-gray-500">Anvi Homeopathic</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- T5 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"They know how to pack a club. The marketing strategy for our events was flawless."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center font-display font-bold text-green-500 text-lg">IC</div>
+                                <div>
+                                    <p class="font-bold font-display">Pushpendra</p>
+                                    <p class="text-sm text-gray-500">Ibiza – The Luxurious Club</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- T6 -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Footfall increased massively. They really understand how to market F&B brands."</p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-gray-800 rounded-full"></div>
+                                <div>
+                                    <p class="font-bold font-display">Deepesh Sahu</p>
+                                    <p class="text-sm text-gray-500">Burger Budds Cafe</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="animate-marquee flex gap-6 group-hover:[animation-play-state:paused]" aria-hidden="true" style="animation-duration: 40s;">
+                        <!-- Duplicated cards from above (omitted inner content for brevity, just keeping structure) -->
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Agni Reach transformed our digital presence. The leads generated were exactly what we needed."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Rajesh Babai</p><p class="text-sm text-gray-500">Magnet Memories 4U</p></div></div>
+                        </div>
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"11K followers in 6 months is no joke. The engagement is through the roof."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Sunny Kushwaha</p><p class="text-sm text-gray-500">SK Photography India</p></div></div>
+                        </div>
+                         <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Solid B2B lead generation. Highly recommend Shivam and his team for strategic growth."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Abraham Naushad</p><p class="text-sm text-gray-500">Indiana Minerals</p></div></div>
+                        </div>
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Our patient acquisition grew steadily thanks to their targeted local campaigns."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Dr. Shikha Verma</p><p class="text-sm text-gray-500">Anvi Homeopathic</p></div></div>
+                        </div>
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"They know how to pack a club. The marketing strategy for our events was flawless."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Pushpendra</p><p class="text-sm text-gray-500">Ibiza – The Luxurious Club</p></div></div>
+                        </div>
+                        <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
+                            <i data-lucide="quote" class="text-brand-orange mb-4 opacity-50 w-8 h-8"></i>
+                            <p class="text-gray-300 mb-6 font-medium">"Footfall increased massively. They really understand how to market F&B brands."</p>
+                            <div class="flex items-center gap-4"><div class="w-12 h-12 bg-gray-800 rounded-full"></div><div><p class="font-bold font-display">Deepesh Sahu</p><p class="text-sm text-gray-500">Burger Budds Cafe</p></div></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact & Footer -->
+            <section id="contact" class="py-24 md:py-32 relative bg-zinc-950">
+                <div class="container mx-auto px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                        <div>
+                            <h2 class="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-8 leading-[0.9]">Let's build a brand people <span class="clip-text-flame">remember.</span></h2>
+                            
+                            <!-- Why Work With Me Checklist -->
+                            <div class="space-y-4 mb-12" id="checklist">
+                                <div class="flex items-center gap-4 text-lg font-medium text-gray-300 checklist-item opacity-0 transform translate-y-4">
+                                    <div class="w-6 h-6 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange"><i data-lucide="check" class="w-4 h-4"></i></div>
+                                    Data-Driven Strategy
+                                </div>
+                                <div class="flex items-center gap-4 text-lg font-medium text-gray-300 checklist-item opacity-0 transform translate-y-4">
+                                    <div class="w-6 h-6 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange"><i data-lucide="check" class="w-4 h-4"></i></div>
+                                    Creative Content Production
+                                </div>
+                                <div class="flex items-center gap-4 text-lg font-medium text-gray-300 checklist-item opacity-0 transform translate-y-4">
+                                    <div class="w-6 h-6 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange"><i data-lucide="check" class="w-4 h-4"></i></div>
+                                    ROI-Focused Campaigns
+                                </div>
+                                <div class="flex items-center gap-4 text-lg font-medium text-gray-300 checklist-item opacity-0 transform translate-y-4">
+                                    <div class="w-6 h-6 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange"><i data-lucide="check" class="w-4 h-4"></i></div>
+                                    Transparent Reporting
+                                </div>
+                                <div class="flex items-center gap-4 text-lg font-medium text-gray-300 checklist-item opacity-0 transform translate-y-4">
+                                    <div class="w-6 h-6 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange"><i data-lucide="check" class="w-4 h-4"></i></div>
+                                    End-to-End Execution
+                                </div>
+                            </div>
+                            
+                            <div class="space-y-4 font-display text-xl md:text-2xl font-bold">
+                                <a href="mailto:info.agnireach@gmail.com" class="block hover:text-brand-orange transition-colors">info.agnireach@gmail.com</a>
+                                <a href="tel:6307772175" class="block hover:text-brand-orange transition-colors">+91 630 777 2175</a>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <form class="glass-panel p-8 md:p-12 rounded-3xl space-y-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-400 mb-2 uppercase tracking-wide">Name</label>
+                                    <input type="text" class="w-full bg-transparent border-b border-gray-700 py-3 focus:outline-none focus:border-brand-orange transition-colors text-white font-medium" placeholder="Your name">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-400 mb-2 uppercase tracking-wide">Email</label>
+                                    <input type="email" class="w-full bg-transparent border-b border-gray-700 py-3 focus:outline-none focus:border-brand-orange transition-colors text-white font-medium" placeholder="your@email.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-400 mb-2 uppercase tracking-wide">Service Interested In</label>
+                                    <select class="w-full bg-transparent border-b border-gray-700 py-3 focus:outline-none focus:border-brand-orange transition-colors text-white font-medium appearance-none">
+                                        <option class="bg-dark text-white">Full Stack Marketing</option>
+                                        <option class="bg-dark text-white">SEO & Content</option>
+                                        <option class="bg-dark text-white">Performance Ads</option>
+                                        <option class="bg-dark text-white">Branding</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-400 mb-2 uppercase tracking-wide">Message</label>
+                                    <textarea rows="3" class="w-full bg-transparent border-b border-gray-700 py-3 focus:outline-none focus:border-brand-orange transition-colors text-white font-medium resize-none" placeholder="Tell me about your brand..."></textarea>
+                                </div>
+                                <button type="submit" class="w-full py-4 bg-white text-dark font-display font-bold text-lg rounded-xl hover:bg-brand-orange hover:text-white transition-colors duration-300 mt-4 cursor-hover">
+                                    Send Transmission
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="py-8 border-t border-gray-900 text-center text-gray-600 font-medium text-sm">
+                <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-6">
+                    <div class="flex items-center gap-4">
+                        <img src="logo.png" alt="Agni Reach Logo" class="h-8 md:h-10 object-contain filter drop-shadow-md">
+                        <p>© Agni Reach 2026. All rights reserved.</p>
+                    </div>
+                    <div class="flex gap-4 mt-4 md:mt-0">
+                        <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                        <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+                        <a href="#" class="hover:text-white transition-colors">Twitter</a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Expertise Modal -->
+    <div id="expertise-modal" class="fixed inset-0 z-50 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="absolute inset-0 bg-dark/80 backdrop-blur-md cursor-pointer cursor-hover" onclick="closeExpertiseModal()"></div>
+        <div class="bg-zinc-900 border border-brand-orange/30 p-8 md:p-12 rounded-3xl max-w-xl w-full mx-4 relative transform translate-y-12 transition-transform duration-300 shadow-[0_0_80px_rgba(255,69,0,0.15)]" id="expertise-modal-content">
+            <button onclick="closeExpertiseModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white cursor-hover bg-black/50 rounded-full p-2">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <h3 id="modal-title" class="font-display text-2xl md:text-3xl font-bold mb-6 text-white drop-shadow-md">Title</h3>
+            <p id="modal-text" class="text-gray-300 text-lg leading-relaxed font-medium">Insight</p>
+            <div class="mt-10 pt-6 border-t border-gray-800/50 flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-brand-orange/20 flex items-center justify-center text-brand-orange">
+                    <i data-lucide="flame" class="w-4 h-4"></i>
+                </div>
+                <p class="text-brand-orange font-bold text-sm tracking-widest uppercase">Agni Reach Insight</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+</html>
