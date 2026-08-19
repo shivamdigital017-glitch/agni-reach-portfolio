@@ -65,10 +65,18 @@
                     <a href="#work" class="hover:text-brand-orange transition-colors">Work</a>
                     <a href="#contact" class="hover:text-brand-orange transition-colors">Contact</a>
                 </div>
-                <button class="md:hidden text-white">
-                    <i data-lucide="menu"></i>
+                <button id="mobile-menu-btn" class="md:hidden text-white z-50 relative p-2">
+                    <i data-lucide="menu" id="menu-icon"></i>
                 </button>
             </nav>
+
+            <!-- Mobile Menu Overlay -->
+            <div id="mobile-menu" class="fixed inset-0 bg-dark/95 backdrop-blur-md z-30 flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transition-all duration-300 transform scale-95">
+                <a href="#about" class="text-4xl font-display font-bold hover:text-brand-orange mobile-link">About</a>
+                <a href="#services" class="text-4xl font-display font-bold hover:text-brand-orange mobile-link">Expertise</a>
+                <a href="#work" class="text-4xl font-display font-bold hover:text-brand-orange mobile-link">Work</a>
+                <a href="#contact" class="text-4xl font-display font-bold hover:text-brand-orange mobile-link">Contact</a>
+            </div>
 
             <!-- Hero Section -->
             <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
@@ -92,11 +100,11 @@
                                 <span class="block pl-0 md:pl-24 text-outline hover:text-white transition-all duration-500 cursor-hover">REACH</span>
                             </h1>
                         </div>
-                        <div class="max-w-xs md:max-w-sm pb-4 md:pb-8">
+                        <div class="max-w-xs md:max-w-sm pb-4 md:pb-8 text-center md:text-left mx-auto md:mx-0">
                             <p class="font-sans text-lg md:text-xl text-gray-300 font-medium mb-6">
                                 We don't just market brands — we make them unforgettable.
                             </p>
-                            <div class="flex flex-wrap gap-4">
+                            <div class="flex flex-col sm:flex-row flex-wrap gap-4 justify-center md:justify-start">
                                 <a href="#contact" class="px-8 py-4 bg-brand-orange text-white font-bold rounded-full hover:bg-white hover:text-dark transition-colors duration-300 cursor-hover flex items-center gap-2 group">
                                     Start a Project 
                                     <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
@@ -139,7 +147,7 @@
                     
                     <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 auto-rows-[250px] md:auto-rows-[300px]">
                         <!-- Large Box 1 -->
-                        <div class="md:col-span-2 md:row-span-2 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('Content Strategy & Branding', 'A strong brand narrative isn\'t just what you say, it\'s what they feel. In a crowded feed, consistency and a distinct voice build trust faster than ad spend alone.')">
+                        <div class="md:col-span-2 row-span-2 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('Content Strategy & Branding', 'A strong brand narrative isn\'t just what you say, it\'s what they feel. In a crowded feed, consistency and a distinct voice build trust faster than ad spend alone.')">
                             <img src="expertise_ai.png" alt="Expertise AI" class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 transition-opacity duration-700 mix-blend-screen pointer-events-none">
                             <div class="absolute top-0 right-0 w-64 h-64 bg-brand-orange/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-brand-orange/20 transition-colors duration-500"></div>
                             <div class="z-10 relative">
@@ -155,7 +163,10 @@
                         <!-- Box 2 -->
                         <div class="md:col-span-1 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col justify-between group relative overflow-hidden cursor-hover cursor-pointer" onclick="openExpertiseModal('SEO (Search Engine Optimization)', 'Over 68% of online experiences begin with a search engine. Proper technical SEO and keyword strategy ensure you are capturing high-intent traffic for free.')">
                             <img src="service_seo.png" alt="SEO AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
-                            <h3 class="font-display text-xl font-bold z-10 relative">SEO</h3>
+                            <div class="z-20 relative">
+                                <h3 class="font-display text-xl font-bold">SEO</h3>
+                                <a href="seo-services-jhansi.html" class="text-sm text-brand-orange hover:text-white font-bold underline mt-1 inline-block" onclick="event.stopPropagation()">SEO Services in Jhansi</a>
+                            </div>
                             <div class="flex items-end justify-between z-10 relative">
                                 <span class="text-4xl font-bold text-gray-500 group-hover:text-brand-orange transition-colors">#1</span>
                                 <i data-lucide="search" class="text-gray-600 group-hover:text-brand-teal transition-colors"></i>
@@ -170,12 +181,12 @@
                         </div>
 
                         <!-- Box 4 -->
-                        <div class="md:col-span-2 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex items-center justify-between group overflow-hidden relative cursor-hover cursor-pointer" onclick="openExpertiseModal('PPC Advertising', 'Paid ads allow precise targeting. By A/B testing ad creatives and optimizing landing pages, you can predictable turn $1 into $3 or $5.')">
+                        <div class="md:col-span-2 md:row-span-1 glass-panel glass-panel-hover rounded-3xl p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between group overflow-hidden relative cursor-hover cursor-pointer" onclick="openExpertiseModal('PPC Advertising', 'Paid ads allow precise targeting. By A/B testing ad creatives and optimizing landing pages, you can predictable turn $1 into $3 or $5.')">
                             <img src="service_ppc.png" alt="PPC AI" class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-700 mix-blend-screen pointer-events-none">
                             <div class="absolute inset-0 bg-gradient-to-r from-transparent via-brand-orange/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
-                            <h3 class="font-display text-2xl font-bold z-10 relative">PPC Advertising</h3>
-                            <div class="text-right z-10 relative">
-                                <p class="text-brand-orange font-bold group-hover:scale-105 transition-transform">ROI Focused</p>
+                            <h3 class="font-display text-2xl font-bold z-10 relative mb-4 sm:mb-0">PPC Advertising</h3>
+                            <div class="text-left sm:text-right z-10 relative">
+                                <p class="text-brand-orange font-bold group-hover:scale-105 transition-transform origin-left sm:origin-right">ROI Focused</p>
                                 <p class="text-3xl font-display font-bold">3x-5x</p>
                             </div>
                         </div>
@@ -251,10 +262,10 @@
                     </div>
                 </div>
                 
-                <div id="cases-container" class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar w-full min-h-[70vh] scroll-smooth pb-12">
+                <div id="cases-container" class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar w-full h-auto scroll-smooth pb-12 items-stretch">
                     
                     <!-- Case 1 -->
-                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                    <div class="w-screen py-12 flex items-center justify-center px-6 md:px-24 flex-shrink-0 panel snap-center">
                         <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div class="order-2 md:order-1">
                                 <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">SK Photography India</h3>
@@ -280,7 +291,7 @@
                     </div>
 
                     <!-- Case 2 -->
-                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                    <div class="w-screen py-12 flex items-center justify-center px-6 md:px-24 flex-shrink-0 panel snap-center">
                         <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div class="order-2 md:order-1">
                                 <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Magnet Memories 4U</h3>
@@ -306,7 +317,7 @@
                     </div>
 
                     <!-- Case 3 -->
-                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                    <div class="w-screen py-12 flex items-center justify-center px-6 md:px-24 flex-shrink-0 panel snap-center">
                         <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div class="order-2 md:order-1">
                                 <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Indiana Minerals</h3>
@@ -323,7 +334,7 @@
                     </div>
 
                     <!-- Case 4 -->
-                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                    <div class="w-screen py-12 flex items-center justify-center px-6 md:px-24 flex-shrink-0 panel snap-center">
                         <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div class="order-2 md:order-1">
                                 <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Dev Ashok Enclave Builders</h3>
@@ -348,7 +359,7 @@
                     </div>
 
                     <!-- Case 5 -->
-                    <div class="w-screen h-full flex items-center justify-center p-6 md:p-24 flex-shrink-0 panel snap-center">
+                    <div class="w-screen py-12 flex items-center justify-center px-6 md:px-24 flex-shrink-0 panel snap-center">
                         <div class="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div class="order-2 md:order-1">
                                 <h3 class="font-display text-4xl md:text-6xl font-bold mb-4">Anvi Homeopathic Clinic</h3>
@@ -385,7 +396,7 @@
                     <h2 class="font-display text-4xl md:text-5xl font-bold text-center">Words from the <span class="text-brand-orange">Frontlines.</span></h2>
                 </div>
                 
-                <div class="flex gap-6 overflow-x-hidden relative w-[200vw] md:w-[150vw] left-0 group">
+                <div class="flex gap-6 overflow-x-hidden relative w-full group">
                     <div class="animate-marquee flex gap-6 group-hover:[animation-play-state:paused]" style="animation-duration: 40s;">
                         <!-- T1 -->
                         <div class="w-80 md:w-96 glass-panel rounded-2xl p-8 flex-shrink-0">
@@ -568,10 +579,17 @@
             </section>
 
             <footer class="py-8 border-t border-gray-900 text-center text-gray-600 font-medium text-sm">
-                <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-6">
-                    <div class="flex items-center gap-4">
+                <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-6 gap-6 md:gap-0">
+                    <div class="flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
                         <img src="logo.png" alt="Agni Reach Logo" class="h-8 md:h-10 object-contain filter drop-shadow-md">
-                        <p>© Agni Reach 2026. All rights reserved.</p>
+                        <div class="flex flex-col items-center md:items-start text-gray-500">
+                            <p>© Agni Reach 2026. All rights reserved.</p>
+                            <div class="flex items-center gap-3 mt-1 text-xs">
+                                <span class="flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> 630777215</span>
+                                <span>|</span>
+                                <span class="flex items-center gap-1"><i data-lucide="mail" class="w-3 h-3"></i> info.agnireach@gmail.com</span>
+                            </div>
+                        </div>
                     </div>
                     <div class="flex gap-4 mt-4 md:mt-0">
                         <a href="#" class="hover:text-white transition-colors">Instagram</a>

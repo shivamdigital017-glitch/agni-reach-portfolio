@@ -151,3 +151,33 @@ window.closeExpertiseModal = () => {
     modalContent.classList.remove('translate-y-0', 'scale-100');
     modalContent.classList.add('translate-y-12', 'scale-95');
 };
+
+// Mobile Menu Logic
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const menuIcon = document.getElementById('menu-icon');
+const mobileLinks = document.querySelectorAll('.mobile-link');
+let isMenuOpen = false;
+
+if (mobileMenuBtn && mobileMenu) {
+    const toggleMenu = () => {
+        isMenuOpen = !isMenuOpen;
+        if (isMenuOpen) {
+            mobileMenu.classList.remove('opacity-0', 'pointer-events-none', 'scale-95');
+            menuIcon.setAttribute('data-lucide', 'x');
+            lucide.createIcons(); // refresh icon
+        } else {
+            mobileMenu.classList.add('opacity-0', 'pointer-events-none', 'scale-95');
+            menuIcon.setAttribute('data-lucide', 'menu');
+            lucide.createIcons(); // refresh icon
+        }
+    };
+
+    mobileMenuBtn.addEventListener('click', toggleMenu);
+    
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            if (isMenuOpen) toggleMenu();
+        });
+    });
+}
